@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap Assignment</title>
+   
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+<link rel="stylesheet" href="styles.css">
+
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">MySite</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+      aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a class="nav-link active" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">About</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Contact</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+<div class="container my-5">
+    <h2 class="mb-4">Registration Form</h2>
+    <form>
+        <div class="row mb-3">
+            <div class="col-md-6">
+                <label for="firstName" class="form-label">First Name</label>
+                <input type="text" class="form-control" id="firstName" placeholder="Enter first name">
+            </div>
+            <div class="col-md-6">
+                <label for="lastName" class="form-label">Last Name</label>
+                <input type="text" class="form-control" id="lastName" placeholder="Enter last name">
+            </div>
+        </div>
+        <div class="mb-3">
+            <label for="email" class="form-label">Email <span class="text-danger">*</span></label>
+            <input type="email" class="form-control" id="email" placeholder="Enter email" required>
+        </div>
+        <div class="mb-3">
+            <label for="password" class="form-label">Password <span class="text-danger">*</span></label>
+            <input type="password" class="form-control" id="password" placeholder="Enter password" required>
+        </div>
+        <div class="mb-3 form-check">
+            <input type="checkbox" class="form-check-input" id="termsCheck">
+            <label class="form-check-label" for="termsCheck">I agree to the terms and conditions</label>
+        </div>
+        <button type="submit" class="btn btn-success">Submit</button>
+    </form>
+</div>
+
+
+<div class="container my-5">
+    <h2 class="mb-4">User Data</h2>
+    <div class="table-responsive">
+        <table class="table table-striped table-hover">
+            <thead class="table-dark">
+                <tr>
+                    <th>#</th>
+                    <th>First Name</th>
+                    <th>Last Name</th>
+                    <th>Email</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>Cameron</td>
+                    <td>Swann</td>
+                    <td>cameron@example.com</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Jessica</td>
+                    <td>Smith</td>
+                    <td>jessica@example.com</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>Michael</td>
+                    <td>Johnson</td>
+                    <td>michael@example.com</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+
+
+<div class="container-fluid my-5 text-center">
+    <h2 class="mb-4">Images and Buttons</h2>
+    <!-- Responsive full-width image -->
+    <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fstatic.vecteezy.com%2Fsystem%2Fresources%2Fpreviews%2F022%2F934%2F082%2Flarge_2x%2Fregister-now-badge-seal-stamp-tag-template-registration-button-register-now-sign-registration-push-button-icon-vector.jpg&f=1&nofb=1&ipt=1ccaa7ed457bc22896bcbb7baffd79a1510b529cec4dadc68c459311db141a7d" class="img-fluid mb-4" alt="Responsive image">
+    <!-- Circular image -->
+    <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fstatic.vecteezy.com%2Fsystem%2Fresources%2Fpreviews%2F024%2F120%2F001%2Foriginal%2Fregister-now-sticker-banner-design-business-concept-flat-illustration-vector.jpg&f=1&nofb=1&ipt=2a692ee345eb1d57126279414ab9539f6611e2b570ee4547f26c7421468ff93b" class="rounded-circle mb-4" alt="Circular image">
+    <div>
+        <!-- Buttons -->
+        <button class="btn btn-primary me-2">Visible on All Screens</button>
+        <button class="btn btn-secondary d-none d-md-inline-block">Hidden on Small Screens</button>
+    </div>
+</div>
+
+<!-- Bootstrap JS Bundle -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,68 @@
+/* styles.css */
+
+/* General Body Styling */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa; /* Light gray background */
+}
+
+/* Navbar */
+.navbar {
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Form Styling */
+form {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Form Inputs */
+form .form-control:focus {
+    border-color: #28a745; /* Bootstrap success green */
+    box-shadow: 0 0 5px rgba(40,167,69,0.3);
+}
+
+/* Submit Button Hover */
+form .btn-success:hover {
+    background-color: #218838;
+    border-color: #1e7e34;
+}
+
+/* Table */
+table {
+    background-color: #ffffff;
+    border-radius: 5px;
+    overflow: hidden; /* Rounded corners with table-responsive */
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+/* Table Header */
+table thead {
+    font-weight: bold;
+}
+
+/* Images */
+.img-fluid {
+    border-radius: 5px;
+}
+
+/* Circular Image */
+.rounded-circle {
+    border: 3px solid #0d6efd; /* Bootstrap primary blue */
+    padding: 3px;
+}
+
+/* Buttons */
+button {
+    min-width: 180px;
+    margin-top: 10px;
+}
+
+/* Responsive Heading */
+h2 {
+    color: #0d6efd; /* Bootstrap primary blue */
+    font-weight: 600;
+}
